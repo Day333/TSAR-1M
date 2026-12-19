@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.env
+data/
+results/
+runs/
+figures/
+geometry/
+tsar1m/
+TSAR-1M-*/
